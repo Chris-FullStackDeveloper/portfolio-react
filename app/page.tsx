@@ -26,10 +26,25 @@ export default function Home() {
       </div>
 
       <div className="body-container">
-        <section className="body-elements">
-          <p className="text: bold;">HARD | SKILLS</p>
-          <p>DEGREES</p>
-        </section>
+
+          <div className="body-leftside-content">
+            <b>HARD | SKILLS</b>
+          <div className="body-leftside-grid">
+            <ul>1</ul>
+            <ul>1</ul>
+            <ul>1</ul>
+            <ul>1</ul>
+          </div></div>
+
+          <div className="body-rightside-content">
+            <b>DEGREES</b>
+          <div className="body-rightside-grid">
+            <ul>1</ul>
+            <ul>1</ul>
+            <ul>1</ul>
+            <ul>1</ul>
+            </div></div>
+
       </div>
 
 </body>
